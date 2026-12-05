@@ -1,0 +1,36 @@
+#paragraph{
+
+    font-weight: bold;
+}
+
+#Customer{
+
+    background-color: aqua;
+
+    margin: 80px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+#main{
+
+    display: flex;
+
+
+}
+
+.one{
+
+    background-color: rgb(100, 100, 100);
+
+    margin-left: 20px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    color: blanchedalmond;
+
+
+}
+
+
+
